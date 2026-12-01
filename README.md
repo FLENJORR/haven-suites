@@ -2,6 +2,12 @@
 
 A premium, responsive hotel website landing page designed to showcase a luxury hospitality experience.
 
+## Preview
+
+![Haven Suites Desktop Preview] (screenshots/desktop-1.png)
+![Haven Suites Desktop Preview] (screenshots/desktop-2.png)
+![Haven Suites Desktop Preview] (screenshots/desktop-3.png)
+
 ## Overview
 
 Haven Suites is a fictional luxury hotel website built as a front-end portfolio project. It features an elegant dark theme, cinematic imagery, smooth animations, and an interactive booking enquiry experience.
