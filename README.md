@@ -12,9 +12,9 @@ A premium, responsive hotel website landing page designed to showcase a luxury h
 
 ### Mobile
 
-![Haven Suites Desktop Preview](screenshots/mobile-1.png)
-![Haven Suites Desktop Preview](screenshots/mobile-2.png)
-![Haven Suites Desktop Preview](screenshots/mobile-2.png)
+![Haven Suites Desktop Preview](screenshots/mobile-1.jpg)
+![Haven Suites Desktop Preview](screenshots/mobile-2.jpg)
+![Haven Suites Desktop Preview](screenshots/mobile-2.jpg)
 
 ## Overview
 
